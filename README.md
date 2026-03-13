@@ -4,7 +4,7 @@
 
 ## Демо
 
-🔗 https://excessu69.github.io/HEX в RGB/
+🔗 https://excessu69.github.io/HEX_RGB/
 
 ## Используемые технологии
 
